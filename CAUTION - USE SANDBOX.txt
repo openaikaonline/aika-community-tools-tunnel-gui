@@ -1,0 +1,16 @@
+CAUTION - USE IN A SANDBOX
+
+This repository contains a third-party executable that was NOT written by
+OpenAika Community and is NOT covered by the MIT license in this repository.
+
+  File: AikaTunnelGUI.exe
+  Size: 29.29 MB
+  Origin: The original author is unknown and no source code is provided. The file tunnel_config.json contains example LAN addresses only.
+
+  - No source code, no license and no warranty are provided.
+  - Run it only inside an isolated VM/sandbox, preferably without network.
+  - Scan it with an antivirus before executing.
+  - Use entirely at your own risk.
+
+The MIT license applies only to the original files authored by OpenAika
+Community in this repository. See THIRD-PARTY-NOTICE.md.
