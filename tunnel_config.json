@@ -1,0 +1,50 @@
+{
+  "LoginSocket Loopback": {
+    "local_host": "127.0.0.1",
+    "local_port": 8831,
+    "targets": [
+      {
+        "ip": "192.168.0.31",
+        "port": 8831,
+        "label": "LoginSocket Lan"
+      },
+      {
+        "ip": "192.168.0.32",
+        "port": 8831,
+        "label": "LoginSocket LAN"
+      }
+    ]
+  },
+  "LoginSocket LAN": {
+    "local_host": "192.168.0.40",
+    "local_port": 8831,
+    "targets": [
+      {
+        "ip": "192.168.0.31",
+        "port": 8831,
+        "label": "LoginSocket LAN"
+      },
+      {
+        "ip": "192.168.0.32",
+        "port": 8831,
+        "label": "LoginSocket LAN"
+      }
+    ]
+  },
+  "TokenSocket Loopback": {
+    "local_host": "127.0.0.1",
+    "local_port": 8090,
+    "targets": [
+      {
+        "ip": "192.168.0.31",
+        "port": 8090,
+        "label": "TokenSocket LAN"
+      },
+      {
+        "ip": "192.168.0.32",
+        "port": 8090,
+        "label": "TokenSocket LAN"
+      }
+    ]
+  }
+}
